@@ -1,3 +1,6 @@
+> **Openvoxa** é um fork do [Minosoft](https://github.com/Bixilon/Minosoft), de Moritz Zwerger (Bixilon), licenciado sob GPL-3.0.
+> Este repositório ainda está no estado original do upstream; o trabalho da Openvoxa começa a partir daqui.
+
 # Minosoft
 
 [<img src="https://shields-io.bixilon.de/matrix/minosoft:matrix.org?style=for-the-badge">](https://matrix.to/#/#minosoft:matrix.org)
